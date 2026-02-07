@@ -1,7 +1,7 @@
 package PagoTarjeta;
 use strict;
 use warnings;
-use lib '24_POO';
+use lib 'Programacion Orientada a Objetos';
 use parent 'Pago';
 
 sub new {
